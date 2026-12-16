@@ -26,7 +26,7 @@ The project uses one architecture and trains it in stages:
 | Value head dimension | 64 |
 | Vocabulary size | 30,000 |
 | Training context length | 512 tokens |
-| Pretraining tokens | 157,201,847 |
+| Pretraining tokens | 409,600,000 |
 | Pretraining steps | 50,000 |
 | Pretraining batch size | 16 |
 | SFT steps | 12,000 |
